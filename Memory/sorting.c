@@ -1,3 +1,5 @@
+// Creating a program that searches in the array of characters  !!
+
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
